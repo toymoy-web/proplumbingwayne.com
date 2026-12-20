@@ -17,7 +17,7 @@
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -150,6 +150,25 @@
   ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-layout-readback">@media(max-width:960px){button.hamburger:has(.nav-menu-lines){min-width:44px;min-height:44px;color:#232b39;position:relative} button.hamburger .nav-menu-lines{display:block!important;width:24px;height:2px;border-radius:2px;background:currentColor;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor} button.hamburger:has(.nav-menu-lines)::before,button.hamburger:has(.nav-menu-lines)::after{content:none!important}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -177,7 +196,7 @@
 <li><a href="/contact/">Contact</a></li>
 <li><a class="nav-cta" href="tel:+19734885410">Call Now</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"><span class="nav-menu-lines" aria-hidden="true"></span></button>
 </div>
 </nav>
 </header>
@@ -206,11 +225,26 @@
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Plumbing Services</a> / General Plumbing Repair</div>
 <h1>General Plumbing Repair in Wayne, NJ</h1>
+<p class="service-hero-intake">When you call, tell us which fixture or room is affected, and what happened just before the problem started.</p>
 <p>Not every plumbing problem fits neatly into one category. For everyday repairs that don't need a specialist service, we diagnose and fix it.</p>
 <div class="chips"><span class="chip">24/7 dispatch</span><span class="chip">Same-day service</span></div>
 </div>
 <div class="herocall"><div class="lbl">Wayne dispatch</div><div class="num">(973) 488-5410</div><a class="btn" href="tel:+19734885410">Call Now</a></div>
 </div></div>
+
+<section class="sec leadsmart-band"><div class="wrap">
+<section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
+<h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
+<p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumbing repair?</strong><p class="body-dispatch-text">Tell us which fixture or room is affected and when the problem started.</p></div><a class="body-dispatch-call" href="tel:+19734885410">Call (973) 488-5410</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-x0" aria-labelledby="leadsmart-intake-x0-title">
+<h2 id="leadsmart-intake-x0-title">Mobile-home plumbing and plumbing vent repair</h2>
+<p>For a mobile or manufactured home plumbing repair, mention whether the failed line is accessible underneath. For plumbing vent repair, describe which drains gurgle or smell and what was running. Vent repair is different from clearing a blockage or replacing a supply line.</p>
+</section>
+</div></section>
 <section class="sec"><div class="wrap twocol">
 <div>
 <div class="kick">What This Covers</div><h2 class="h2-sub">The Repairs That Don't Fit a Specific Category</h2>
